@@ -41,7 +41,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install projdoc
-        run: pip install git+https://github.com/hemat-token/projdoc@main
+        run: pip install git+https://github.com/hemat-token/projdoc_repo@main
       - name: Generate STRUCTURE.md
         run: python -m projdoc . --lang en -o STRUCTURE.md
       - name: Upload STRUCTURE.md
