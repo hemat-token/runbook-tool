@@ -30,7 +30,6 @@ jobs:
         run: python -m unittest discover -s tests -v
 
   # Dogfooding: generate STRUCTURE.md for this project using projdoc
-  continue-on-error: true
   projdoc:
     continue-on-error: true
     name: Generate STRUCTURE.md (projdoc dogfooding)
@@ -53,8 +52,8 @@ jobs:
           retention-days: 7
 
   # Dogfooding: run runbook-tool on own test logs
-  continue-on-error: true
   runbook-self:
+    continue-on-error: true
     name: Analyze own test logs (runbook-tool dogfooding)
     runs-on: ubuntu-latest
     steps:
@@ -78,8 +77,8 @@ jobs:
           retention-days: 7
 
   # Dogfooding: generate skeleton for a demo python project using reposkel
-  continue-on-error: true
   reposkel-demo:
+    continue-on-error: true
     name: Generate demo skeleton (reposkel dogfooding)
     runs-on: ubuntu-latest
     steps:
