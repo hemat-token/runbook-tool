@@ -2,12 +2,12 @@
 
 > 🇮🇩 Dokumentasi bahasa Indonesia: [README.id.md](README.id.md). **Status: alpha (0.1.0).**
 
-[![CI](https://github.com/<OWNER>/runbook-tool/actions/workflows/ci.yml/badge.svg)](https://github.com/<OWNER>/runbook-tool/actions/workflows/ci.yml)
+[![CI](https://github.com/hemat-token/runbook-tool/actions/workflows/ci.yml/badge.svg)](https://github.com/hemat-token/runbook-tool/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/universal-runbook)](https://pypi.org/project/universal-runbook/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 
-**Ecosystem:** [projdoc](https://github.com/<OWNER>/projdoc) · [source-navigator](https://github.com/<OWNER>/source-navigator) · [reposkel](https://github.com/<OWNER>/reposkel) — *4 tools that dogfood each other in CI*
+**Ecosystem:** [projdoc](https://github.com/hemat-token/projdoc) · [source-navigator](https://github.com/hemat-token/source-navigator) · [reposkel](https://github.com/hemat-token/reposkel) — *4 tools that dogfood each other in CI*
 
 A pure-standard-library Python tool that finds and reads build / compile / lint / test logs and turns them into a
 **persistent fix plan**: structured tasks that a developer or an AI coding agent (OpenCode, Codex, Claude Code, Gemini, …)
@@ -156,9 +156,9 @@ Project ini **dibangun saling pakai** dengan 3 tools saudara — lihat CI [`.git
 
 | Tool | Peran di CI runbook-tool |
 |------|---------------------------|
-| **[projdoc](https://github.com/<OWNER>/projdoc)** | Generate `STRUCTURE.md` untuk project ini (lihat artifact `structure-md`) |
-| **[source-navigator](https://github.com/<OWNER>/source-navigator)** | (opsional) Navigasi Kotlin jika ada file `.kt` di project |
-| **[reposkel](https://github.com/<OWNER>/reposkel)** | Template CI ini di-generate via reposkel `--type python` |
+| **[projdoc](https://github.com/hemat-token/projdoc)** | Generate `STRUCTURE.md` untuk project ini (lihat artifact `structure-md`) |
+| **[source-navigator](https://github.com/hemat-token/source-navigator)** | (opsional) Navigasi Kotlin jika ada file `.kt` di project |
+| **[reposkel](https://github.com/hemat-token/reposkel)** | Template CI ini di-generate via reposkel `--type python` |
 
 > Artifact CI: `structure-md`, `runbook-self` (analisis log unittest sendiri), `reposkel-demo`.
 

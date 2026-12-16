@@ -40,7 +40,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install projdoc
-        run: pip install git+https://github.com/<OWNER>/projdoc@main
+        run: pip install git+https://github.com/hemat-token/projdoc@main
       - name: Generate STRUCTURE.md
         run: python -m projdoc . --lang en -o STRUCTURE.md
       - name: Upload STRUCTURE.md
@@ -85,7 +85,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install reposkel
-        run: pip install git+https://github.com/<OWNER>/reposkel@main
+        run: pip install git+https://github.com/hemat-token/reposkel@main
       - name: Generate demo python project skeleton
         run: |
           reposkel init "demo-python" --type python --author "Demo" --description "Demo project" --owner demo --no-ci --dry-run

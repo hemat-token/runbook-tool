@@ -1,0 +1,38 @@
+# Universal Runbook Generator - Code Owners
+
+# Global owners (fallback)
+* @hemat-token
+
+# Core pipeline
+/runbookgen/pipeline.py @hemat-token
+
+# Scanning & log discovery
+/runbookgen/scanner.py @hemat-token
+
+# Parsers
+/runbookgen/parsers/ @hemat-token
+
+# Normalization (redaction, classification, fingerprints)
+/runbookgen/normalize.py @hemat-token
+
+# Root cause analysis
+/runbookgen/rootcause.py @hemat-token
+
+# Task generation
+/runbookgen/taskgen.py @hemat-token
+
+# Reconciliation & store
+/runbookgen/reconcile.py @hemat-token
+/runbookgen/store.py @hemat-token
+
+# Rendering
+/runbookgen/render/ @hemat-token
+
+# CLI
+/runbookgen/cli.py @hemat-token
+
+# Tests
+/tests/ @hemat-token
+
+# Documentation
+/docs/ @hemat-token
