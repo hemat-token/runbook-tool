@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "universal-runbook"
-version = "0.0.1"
+version = "0.1.0"
 description = "Analyzer log build/compile/test yang menghasilkan runbook tugas perbaikan untuk developer dan AI coding agent"
 readme = "README.md"
 requires-python = ">=3.9"
