@@ -1,0 +1,2 @@
+Program.cs(12,5): error CS0103: The name 'x' does not exist in the current context [/src/demo.csproj]
+/src/demo.csproj : error NU1101: Unable to find package Foo.Bar. No packages exist with this id in source(s): nuget.org

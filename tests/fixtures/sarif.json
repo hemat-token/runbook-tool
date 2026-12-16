@@ -1,0 +1,3 @@
+{"version":"2.1.0","runs":[{"tool":{"driver":{"name":"Semgrep","rules":[{"id":"sql-inj","properties":{"tags":["security"]}}]}},
+"results":[{"ruleId":"sql-inj","level":"error","message":{"text":"Possible SQL injection"},
+"locations":[{"physicalLocation":{"artifactLocation":{"uri":"src/db.py"},"region":{"startLine":7,"startColumn":3}}}]}]}]}

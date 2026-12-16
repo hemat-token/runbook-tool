@@ -1,0 +1,8 @@
+[96ma.ts[0m:[93m4[0m:[93m9[0m - [91merror[0m[90m TS1109: [0mExpression expected.
+
+[7m4[0m let y = ;
+[7m [0m [91m        ~[0m
+
+
+Found 1 error in a.ts[90m:4[0m
+

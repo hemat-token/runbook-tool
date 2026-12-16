@@ -1,0 +1,6 @@
+gcc -Wall -o ok ok.c
+/usr/bin/ld: /tmp/ccLlGh05.o: in function `main':
+ok.c:(.text+0x9): undefined reference to `bar'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:3: ok] Error 1
+exit=2

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="8.0">
+  <file name="src/Main.java">
+    <error line="3" column="1" severity="warning" message="Unused import - java.util.List." source="UnusedImports"/>
+    <error line="9" severity="error" message="Missing a Javadoc comment." source="JavadocMethod"/>
+  </file>
+</checkstyle>

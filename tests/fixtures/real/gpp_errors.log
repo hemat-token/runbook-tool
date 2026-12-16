@@ -1,0 +1,15 @@
+warn.c: In function 'int main()':
+warn.c:4:13: error: invalid conversion from 'const char*' to 'int' [-fpermissive]
+    4 |     int x = "text";
+      |             ^~~~~~
+      |             |
+      |             const char*
+warn.c:5:20: error: 'undeclared_var' was not declared in this scope
+    5 |     printf("%d\n", undeclared_var);
+      |                    ^~~~~~~~~~~~~~
+warn.c:3:9: warning: unused variable 'unused' [-Wunused-variable]
+    3 |     int unused;
+      |         ^~~~~~
+warn.c:4:9: warning: unused variable 'x' [-Wunused-variable]
+    4 |     int x = "text";
+      |         ^

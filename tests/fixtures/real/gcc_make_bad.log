@@ -1,0 +1,7 @@
+gcc -Wall -Wextra -o bad main.c
+main.c:2:10: fatal error: missing_header.h: No such file or directory
+    2 | #include "missing_header.h"
+      |          ^~~~~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:5: bad] Error 1
+exit=2

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "universal-runbook"
+version = "0.0.1"
+description = "Analyzer log build/compile/test yang menghasilkan runbook tugas perbaikan untuk developer dan AI coding agent"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["build", "logs", "diagnostics", "ci", "ai-agents", "work-plan"]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Build Tools",
+]
+
+[project.scripts]
+runbook = "runbookgen.cli:main"
+
+[tool.setuptools]
+packages = ["runbookgen", "runbookgen.parsers", "runbookgen.render"]

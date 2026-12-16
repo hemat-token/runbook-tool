@@ -1,0 +1,2 @@
+  error • Undefined name 'foo' • lib/main.dart:3:5 • undefined_identifier
+  warning • Unused import: 'dart:io' • lib/main.dart:1:8 • unused_import

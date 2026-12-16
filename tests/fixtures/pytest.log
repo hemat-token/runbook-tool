@@ -1,0 +1,4 @@
+============================= test session starts ==============================
+FAILED tests/test_calc.py::test_add - AssertionError: assert 3 == 4
+ERROR tests/test_io.py::test_read - ModuleNotFoundError: No module named 'yaml'
+=========================== 1 failed, 5 passed, 1 error in 0.42s ===============

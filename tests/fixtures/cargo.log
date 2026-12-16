@@ -1,0 +1,14 @@
+   Compiling demo v0.1.0 (/work/demo)
+error[E0425]: cannot find value `y` in this scope
+ --> src/main.rs:4:20
+  |
+4 |     println!("{}", y);
+  |                    ^ not found in this scope
+
+warning: unused variable: `x`
+ --> src/main.rs:3:9
+  |
+3 |     let x = 1;
+  |         ^ help: if this is intentional, prefix it with an underscore
+
+error: could not compile `demo` due to previous error

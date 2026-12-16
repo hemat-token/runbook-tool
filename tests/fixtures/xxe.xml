@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<!DOCTYPE lolz [<!ENTITY a "aaaa">]>
+<testsuite name="x"><testcase name="t"><failure message="&a;"/></testcase></testsuite>

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<testsuite name="s" tests="3" failures="1" errors="0" skipped="1">
+  <testcase classname="com.acme.CalcTest" name="testAdd"><failure message="expected 4 but was 3">trace</failure></testcase>
+  <testcase classname="com.acme.CalcTest" name="testSub"/>
+  <testcase classname="com.acme.CalcTest" name="testIgnored"><skipped/></testcase>
+</testsuite>

@@ -1,0 +1,14 @@
+warn.c: In function 'main':
+warn.c:4:13: warning: initialization of 'int' from 'char *' makes integer from pointer without a cast [-Wint-conversion]
+    4 |     int x = "text";
+      |             ^~~~~~
+warn.c:5:20: error: 'undeclared_var' undeclared (first use in this function)
+    5 |     printf("%d\n", undeclared_var);
+      |                    ^~~~~~~~~~~~~~
+warn.c:5:20: note: each undeclared identifier is reported only once for each function it appears in
+warn.c:4:9: warning: unused variable 'x' [-Wunused-variable]
+    4 |     int x = "text";
+      |         ^
+warn.c:3:9: warning: unused variable 'unused' [-Wunused-variable]
+    3 |     int unused;
+      |         ^~~~~~

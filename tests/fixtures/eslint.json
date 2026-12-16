@@ -1,0 +1,1 @@
+[{"filePath":"/work/src/a.js","messages":[{"ruleId":"no-undef","severity":2,"message":"'x' is not defined.","line":4,"column":1},{"ruleId":"no-unused-vars","severity":1,"message":"'y' is assigned a value but never used.","line":5,"column":7}]}]

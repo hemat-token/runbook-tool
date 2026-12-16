@@ -1,0 +1,5 @@
+This guide explains how errors are reported.
+  error: this is an indented example in the docs
+# ERROR handling notes
+0 errors, 0 warnings
+Total errors: 0

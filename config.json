@@ -1,0 +1,97 @@
+{
+  "excluded_dirs": [
+    ".git",
+    ".hg",
+    ".svn",
+    "node_modules",
+    ".venv",
+    "venv",
+    "env",
+    ".tox",
+    ".nox",
+    "vendor",
+    "__pycache__",
+    "cache",
+    ".cache",
+    ".gradle",
+    ".idea",
+    ".vscode",
+    "tmp",
+    "temp",
+    ".mypy_cache",
+    ".ruff_cache",
+    "site-packages"
+  ],
+  "included_dirs": [],
+  "excluded_globs": [],
+  "included_extensions": [
+    ".log",
+    ".txt",
+    ".out",
+    ".err",
+    ".json",
+    ".jsonl",
+    ".xml",
+    ".html",
+    ".htm",
+    ".sarif"
+  ],
+  "log_name_hints": [
+    "build",
+    "compile",
+    "test",
+    "lint",
+    "junit",
+    "report",
+    "output",
+    "gradle",
+    "maven",
+    "cmake",
+    "checkstyle",
+    "sarif",
+    "pipeline",
+    "error",
+    "stderr",
+    "stdout",
+    "analy",
+    "diagnostic",
+    "tsc",
+    "eslint",
+    "pytest",
+    "cargo",
+    "make"
+  ],
+  "max_file_size_mb": 100,
+  "structured_max_file_size_mb": 50,
+  "max_depth": 12,
+  "disabled_parsers": [],
+  "output_dir": null,
+  "severity_filter": [],
+  "duplicate_detection": {
+    "hash_duplicates": true,
+    "max_occurrences_per_finding": 50
+  },
+  "history": {
+    "enabled": true,
+    "max_backups": 10,
+    "max_checkpoint_files": 200
+  },
+  "source_context_lines": 3,
+  "max_source_file_kb": 2048,
+  "max_diagnostics": 50000,
+  "max_manifest_entries": 20000,
+  "html_report": {
+    "title": "Runbook Report",
+    "max_tasks": 500
+  },
+  "markdown_max_detailed": 300,
+  "redaction": {
+    "enabled": true,
+    "extra_patterns": []
+  },
+  "ai_export": {
+    "max_tasks": 40
+  },
+  "sub_runbooks": "auto",
+  "sub_runbook_threshold": 40
+}

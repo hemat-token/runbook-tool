@@ -1,0 +1,42 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /tmp/real/py
+plugins: platformdirs-4.13.0
+collected 3 items
+
+test_calc.py FFF                                                         [100%]
+
+=================================== FAILURES ===================================
+__________________________________ T.test_add __________________________________
+
+self = <test_calc.T testMethod=test_add>
+
+    def test_add(self):
+>       self.assertEqual(1 + 1, 3)
+E       AssertionError: 2 != 3
+
+test_calc.py:4: AssertionError
+_________________________________ T.test_boom __________________________________
+
+self = <test_calc.T testMethod=test_boom>
+
+    def test_boom(self):
+>       raise ValueError("boom")
+E       ValueError: boom
+
+test_calc.py:6: ValueError
+______________________________ test_pytest_style _______________________________
+
+    def test_pytest_style():
+>       assert [1, 2] == [1, 3]
+E       assert [1, 2] == [1, 3]
+E         
+E         At index 1 diff: 2 != 3
+E         Use -v to get more diff
+
+test_calc.py:8: AssertionError
+=========================== short test summary info ============================
+FAILED test_calc.py::T::test_add - AssertionError: 2 != 3
+FAILED test_calc.py::T::test_boom - ValueError: boom
+FAILED test_calc.py::test_pytest_style - assert [1, 2] == [1, 3]
+============================== 3 failed in 0.01s ===============================

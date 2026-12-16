@@ -1,0 +1,15 @@
+> Task :app:compileDebugKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> Could not resolve all files for configuration ':app:debugCompileClasspath'.
+   > Could not find com.squareup.okhttp3:okhttp:4.99.0.
+     Searched in the following locations:
+       - https://repo.maven.apache.org/maven2/com/squareup/okhttp3/okhttp/4.99.0/okhttp-4.99.0.pom
+
+* Try:
+> Run with --info option.
+
+BUILD FAILED in 3s

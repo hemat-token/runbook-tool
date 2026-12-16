@@ -1,0 +1,6 @@
+# demo
+./main.go:5:2: undefined: foo
+./main.go:9:6: declared and not used: z
+--- FAIL: TestSum (0.00s)
+    sum_test.go:12: expected 4, got 5
+FAIL

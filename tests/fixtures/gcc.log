@@ -1,0 +1,8 @@
+make[1]: Entering directory '/build'
+src/main.c:12:5: error: 'foo' undeclared (first use in this function)
+src/main.c:20:10: warning: unused variable 'x' [-Wunused-variable]
+src/util.c:3:10: fatal error: missing.h: No such file or directory
+/usr/bin/ld: main.o: in function `main':
+main.c:(.text+0x9): undefined reference to `bar'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:12: all] Error 2
